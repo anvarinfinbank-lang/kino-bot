@@ -4,7 +4,7 @@ ini_set('display_errors', true);
 
 
 
-define('API_KEY', '8036407472:AAH25ALA92NPvmRCxbfSsAL4Bz4_6VvQe7A');
+define('API_KEY', '8036407472:AAGR3gWQpoApuFkigZq4_yMxLL6douj9B_c');
 
 $idbot = 8036407472;
 $umidjon = 7367129888;
@@ -950,6 +950,7 @@ mysqli_query($connect, "UPDATE `texts` SET `$a` = '$tx' WHERE `id` = 1");
 mysqli_query($connect, "UPDATE `user_id` SET `step` = '0' WHERE `id` = $cid");
 exit();
 }
+
 
 
 ?>
